@@ -1,0 +1,12 @@
+{
+ "versions": [
+  {
+   "version": 23,
+   "date": "2026-12-29",
+   "file": "versions/MiniDrifts-e23.html",
+   "notes": "First offline version, editor built in",
+   "minTrackFormat": 1,
+   "trackFormat": 3
+  }
+ ]
+}
